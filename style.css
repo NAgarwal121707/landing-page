@@ -20,7 +20,7 @@ background:white;text-decoration:none; color:#333;}
 .hero_text{max-width:600px;}
 .hero_text >h2{font-size:48px; line-height:1.2;}
 .hero_text >p{font-size:18px; padding: 20px 0;}
-.hero_image >img {width:700px;}
+.hero_image >img {width:100%; height:auto;}
 .change_text_color{color:#4f46e5;}
 /* HERO BUTTONS */
 .hero_buttons {display: flex; gap:15px;}
@@ -33,7 +33,7 @@ background:white;text-decoration:none; color:#333;}
 .trusted_logos img{height:28px; filter:grayscale(100%); opacity:0.7;}
 .trusted_logos span{font-size:18px;}
 .product{background:linear-gradient(180deg, #f4f6fe, #ffffff); padding:60px 40px; text-align:center;}
-.product .container{display:flex; gap:20px; justify-content:space-between; margin-bottom:60px;}
+.product .container{display:flex; gap:20px; justify-content:space-between; margin-bottom:60px; flex-wrap:wrap;}
 .card{min-width:220px; background:#fff; border-radius:16px; padding:25px;
 box-shadow:0 10px 25px rgba(0,0,0,0.05); flex:1 1 22%; flex-wrap:wrap;}
 .product h2{margin:0 0 40px 0; font-size:40px;}
@@ -47,12 +47,25 @@ box-shadow:0 10px 25px rgba(0,0,0,0.05); flex:1 1 22%; flex-wrap:wrap;}
 .step_content img{ width:150px; border-radius:10px;padding:15px;  border: 4px solid #ddd;}
 /* STEP ITEM */
 .step_item{padding:30px; background:#fff; border-radius:16px;box-shadow:0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
- width:300px;text-align:center;}
+ max-width:300px;text-align:center; width:100%;}
 .step_text_item{align-items:baseline; display:flex; justify-content:center; margin-top:15px;}
 /* NUMBER CIRCLE */
 .circle{background:#4f46e5; color:#fff; width:30px; height:30px; border-radius:50%; display:flex; align-items:center;
 justify-content:center; margin-right:8px;}
 .step_item p{font-size:20px;}
+@media (max-width: 768px) {
+ header{padding:15px 20px; flex-direction:column; gap:10px;}
+ nav ul{flex-wrap:wrap; justify-content:center;}
+ .hero_content{flex-direction:column; text-align:center;}
+ .hero_text h2{font-size:48px;}
+ .hero_image > img{width:100%;}
+ .hero_buttons{justify-content:center;}
+ .card {flex:1 1 100%;}
+ .step_content{flex-direction: column; align-items:center;}
+ .step_item{width:100%;}
+
+}
+
 
 
 
