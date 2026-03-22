@@ -17,6 +17,7 @@ background:white;text-decoration:none; color:#333;}
 .btn_tryfree:hover{background:#4338ca;}
 #hero{background-color:#f4f6fe; padding:60px;}
 .hero_content{align-items:center; display:flex; justify-content:space-between;}
+
 .hero_text >h2{font-size:48px; line-height:1.2;}
 .hero_text >p{font-size:18px; padding: 20px 0;}
 .hero_image >img {width:100%; height:auto;}
@@ -53,51 +54,71 @@ box-shadow:0 10px 25px rgba(0,0,0,0.05); flex:1 1 22%; flex-wrap:wrap;}
 justify-content:center; margin-right:8px;}
 .step_item p{font-size:20px;}
 @media (max-width: 768px) {
-body{overflow-x:hidden;}
- #hero{padding:30px 20px;}
- header{padding:15px 20px; flex-direction:column; gap:10px;}
- nav ul{flex-wrap:wrap; justify-content:center;}
- .hero_content{flex-direction:column; text-align:center;}
- .hero_text h2{font-size:48px;}
- .hero_image > img{width:100%;}
- .hero_buttons{justify-content:center;}
- .card {flex:1 1 100%;}
- .step_content{flex-direction: column; align-items:center;}
- .step_item{width:100%;}
-#hero {
-        padding: 30px 20px;
+
+    /* PREVENT OVERFLOW */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* HEADER */
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+        gap: 10px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav_action {
+        justify-content: center;
+    }
+
+    /* HERO */
+    .hero_content {
+        flex-direction: column;
+        text-align: center;
     }
 
     .hero_text h2 {
         font-size: 26px;
     }
 
-    .hero_text p {
-        font-size: 16px;
-    }
-
     .hero_image img {
-        width: 100%;
+        max-width: 100%;
         margin-top: 20px;
     }
 
-    /* FEATURES */
-    .product {
-        padding: 40px 20px;
+    /* TRUSTED LOGOS */
+    .trusted_logos {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    /* PRODUCT CARDS */
+    .product .container {
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
     .card {
-        margin-bottom: 20px;
+        flex: 1 1 100%;
     }
 
     /* STEPS */
-    .steps {
-        padding: 40px 20px;
+    .step_content {
+        flex-direction: column;
+        align-items: center;
     }
 
     .step_item {
-        margin-bottom: 20px;
+        width: 100%;
+        max-width: 320px;
     }
+
 }
 
 
